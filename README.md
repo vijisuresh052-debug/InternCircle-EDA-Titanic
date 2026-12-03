@@ -99,3 +99,20 @@ not removed automatically.
 ## Author
 
 Add your name and professional profile before publishing.
+
+## Data Visualizations
+
+### 1. Survival Rate by Gender
+![Survival by Gender](visualizations/survival_by_gender.png)
+
+### 2. Survival Rate by Passenger Class
+![Survival by Class](visualizations/survival_by_class.png)
+
+### 3. Correlation Heatmap
+![Correlation Heatmap](visualizations/correlation_heatmap.png)
+
+### 4. Missing Values Analysis
+![Missing Values](visualizations/missing_values_heatmap.png)
+
+### 5. Age and Fare Outlier Analysis
+![Age and Fare Boxplots](visualizations/age_fare_boxplots.png)
